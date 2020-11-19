@@ -1,0 +1,203 @@
+ cat << EOF | sed -e 's/.*bw=\([0-9.]*\)[KM]iB\/s.*$/\1+/' | awk '{sum+=$1} END {print sum/5}'
+
+benchmarking imgs/enwik9_4k.erofs.img with erofs
+mntdir/enwik9
+[seqread]
+   READ: bw=752MiB/s (788MB/s), 752MiB/s-752MiB/s (788MB/s-788MB/s), io=954MiB (1000MB), run=1269-1269msec
+   READ: bw=761MiB/s (798MB/s), 761MiB/s-761MiB/s (798MB/s-798MB/s), io=954MiB (1000MB), run=1253-1253msec
+   READ: bw=759MiB/s (796MB/s), 759MiB/s-759MiB/s (796MB/s-796MB/s), io=954MiB (1000MB), run=1257-1257msec
+   READ: bw=746MiB/s (782MB/s), 746MiB/s-746MiB/s (782MB/s-782MB/s), io=954MiB (1000MB), run=1279-1279msec
+   READ: bw=758MiB/s (795MB/s), 758MiB/s-758MiB/s (795MB/s-795MB/s), io=954MiB (1000MB), run=1258-1258msec
+benchmarking imgs/enwik9_4k.ext4.img with ext4
+mntdir/enwik9
+[seqread]
+   READ: bw=778MiB/s (816MB/s), 778MiB/s-778MiB/s (816MB/s-816MB/s), io=954MiB (1000MB), run=1226-1226msec
+   READ: bw=725MiB/s (760MB/s), 725MiB/s-725MiB/s (760MB/s-760MB/s), io=954MiB (1000MB), run=1315-1315msec
+   READ: bw=749MiB/s (786MB/s), 749MiB/s-749MiB/s (786MB/s-786MB/s), io=954MiB (1000MB), run=1273-1273msec
+   READ: bw=780MiB/s (818MB/s), 780MiB/s-780MiB/s (818MB/s-818MB/s), io=954MiB (1000MB), run=1222-1222msec
+   READ: bw=728MiB/s (763MB/s), 728MiB/s-728MiB/s (763MB/s-763MB/s), io=954MiB (1000MB), run=1310-1310msec
+benchmarking imgs/enwik9_16k.f2fs.img with f2fs
+mntdir/enwik9
+[seqread]
+   READ: bw=689MiB/s (723MB/s), 689MiB/s-689MiB/s (723MB/s-723MB/s), io=954MiB (1000MB), run=1384-1384msec
+   READ: bw=691MiB/s (724MB/s), 691MiB/s-691MiB/s (724MB/s-724MB/s), io=954MiB (1000MB), run=1381-1381msec
+   READ: bw=689MiB/s (722MB/s), 689MiB/s-689MiB/s (722MB/s-722MB/s), io=954MiB (1000MB), run=1385-1385msec
+   READ: bw=706MiB/s (740MB/s), 706MiB/s-706MiB/s (740MB/s-740MB/s), io=954MiB (1000MB), run=1351-1351msec
+   READ: bw=704MiB/s (738MB/s), 704MiB/s-704MiB/s (738MB/s-738MB/s), io=954MiB (1000MB), run=1355-1355msec
+benchmarking imgs/enwik9_128k.f2fs.img with f2fs
+mntdir/enwik9
+[seqread]
+   READ: bw=731MiB/s (767MB/s), 731MiB/s-731MiB/s (767MB/s-767MB/s), io=954MiB (1000MB), run=1304-1304msec
+   READ: bw=789MiB/s (828MB/s), 789MiB/s-789MiB/s (828MB/s-828MB/s), io=954MiB (1000MB), run=1208-1208msec
+   READ: bw=679MiB/s (712MB/s), 679MiB/s-679MiB/s (712MB/s-712MB/s), io=954MiB (1000MB), run=1405-1405msec
+   READ: bw=688MiB/s (721MB/s), 688MiB/s-688MiB/s (721MB/s-721MB/s), io=954MiB (1000MB), run=1386-1386msec
+   READ: bw=668MiB/s (700MB/s), 668MiB/s-668MiB/s (700MB/s-700MB/s), io=954MiB (1000MB), run=1428-1428msec
+benchmarking imgs/enwik9_4k.squashfs.img with squashfs
+mntdir/enwik9
+[seqread]
+   READ: bw=42.2MiB/s (44.3MB/s), 42.2MiB/s-42.2MiB/s (44.3MB/s-44.3MB/s), io=954MiB (1000MB), run=22595-22595msec
+   READ: bw=40.0MiB/s (42.0MB/s), 40.0MiB/s-40.0MiB/s (42.0MB/s-42.0MB/s), io=954MiB (1000MB), run=23271-23271msec
+   READ: bw=41.3MiB/s (43.3MB/s), 41.3MiB/s-41.3MiB/s (43.3MB/s-43.3MB/s), io=954MiB (1000MB), run=23081-23081msec
+   READ: bw=40.7MiB/s (42.7MB/s), 40.7MiB/s-40.7MiB/s (42.7MB/s-42.7MB/s), io=954MiB (1000MB), run=23426-23426msec
+   READ: bw=42.3MiB/s (44.4MB/s), 42.3MiB/s-42.3MiB/s (44.4MB/s-44.4MB/s), io=954MiB (1000MB), run=22540-22540msec
+benchmarking imgs/enwik9_16k.squashfs.img with squashfs
+mntdir/enwik9
+[seqread]
+   READ: bw=93.1MiB/s (97.6MB/s), 93.1MiB/s-93.1MiB/s (97.6MB/s-97.6MB/s), io=954MiB (1000MB), run=10247-10247msec
+   READ: bw=95.2MiB/s (99.8MB/s), 95.2MiB/s-95.2MiB/s (99.8MB/s-99.8MB/s), io=954MiB (1000MB), run=10020-10020msec
+   READ: bw=91.1MiB/s (95.6MB/s), 91.1MiB/s-91.1MiB/s (95.6MB/s-95.6MB/s), io=954MiB (1000MB), run=10465-10465msec
+   READ: bw=94.7MiB/s (99.3MB/s), 94.7MiB/s-94.7MiB/s (99.3MB/s-99.3MB/s), io=954MiB (1000MB), run=10067-10067msec
+   READ: bw=93.1MiB/s (97.6MB/s), 93.1MiB/s-93.1MiB/s (97.6MB/s-97.6MB/s), io=954MiB (1000MB), run=10242-10242msec
+benchmarking imgs/enwik9_128k.squashfs.img with squashfs
+mntdir/enwik9
+[seqread]
+   READ: bw=261MiB/s (273MB/s), 261MiB/s-261MiB/s (273MB/s-273MB/s), io=954MiB (1000MB), run=3658-3658msec
+   READ: bw=270MiB/s (283MB/s), 270MiB/s-270MiB/s (283MB/s-283MB/s), io=954MiB (1000MB), run=3535-3535msec
+   READ: bw=264MiB/s (277MB/s), 264MiB/s-264MiB/s (277MB/s-277MB/s), io=954MiB (1000MB), run=3607-3607msec
+   READ: bw=276MiB/s (289MB/s), 276MiB/s-276MiB/s (289MB/s-289MB/s), io=954MiB (1000MB), run=3457-3457msec
+   READ: bw=261MiB/s (273MB/s), 261MiB/s-261MiB/s (273MB/s-273MB/s), io=954MiB (1000MB), run=3657-3657msec
+
+
+benchmarking imgs/enwik9_4k.erofs.img with erofs
+mntdir/enwik9
+[randread]
+   READ: bw=60.9MiB/s (63.9MB/s), 60.9MiB/s-60.9MiB/s (63.9MB/s-63.9MB/s), io=954MiB (1000MB), run=15657-15657msec
+   READ: bw=59.5MiB/s (62.4MB/s), 59.5MiB/s-59.5MiB/s (62.4MB/s-62.4MB/s), io=954MiB (1000MB), run=16034-16034msec
+   READ: bw=59.4MiB/s (62.3MB/s), 59.4MiB/s-59.4MiB/s (62.3MB/s-62.3MB/s), io=954MiB (1000MB), run=16062-16062msec
+   READ: bw=59.2MiB/s (62.0MB/s), 59.2MiB/s-59.2MiB/s (62.0MB/s-62.0MB/s), io=954MiB (1000MB), run=16118-16118msec
+   READ: bw=61.7MiB/s (64.7MB/s), 61.7MiB/s-61.7MiB/s (64.7MB/s-64.7MB/s), io=954MiB (1000MB), run=15466-15466msec
+benchmarking imgs/enwik9_4k.ext4.img with ext4
+mntdir/enwik9
+[randread]
+   READ: bw=24.0MiB/s (26.2MB/s), 24.0MiB/s-24.0MiB/s (26.2MB/s-26.2MB/s), io=954MiB (1000MB), run=38155-38155msec
+   READ: bw=24.3MiB/s (25.5MB/s), 24.3MiB/s-24.3MiB/s (25.5MB/s-25.5MB/s), io=954MiB (1000MB), run=39186-39186msec
+   READ: bw=24.2MiB/s (25.4MB/s), 24.2MiB/s-24.2MiB/s (25.4MB/s-25.4MB/s), io=954MiB (1000MB), run=39366-39366msec
+   READ: bw=23.3MiB/s (24.4MB/s), 23.3MiB/s-23.3MiB/s (24.4MB/s-24.4MB/s), io=954MiB (1000MB), run=40915-40915msec
+   READ: bw=23.6MiB/s (24.8MB/s), 23.6MiB/s-23.6MiB/s (24.8MB/s-24.8MB/s), io=954MiB (1000MB), run=40339-40339msec
+benchmarking imgs/enwik9_16k.f2fs.img with f2fs
+mntdir/enwik9
+[randread]
+   READ: bw=25.7MiB/s (26.0MB/s), 25.7MiB/s-25.7MiB/s (26.0MB/s-26.0MB/s), io=954MiB (1000MB), run=37063-37063msec
+   READ: bw=21.0MiB/s (22.1MB/s), 21.0MiB/s-21.0MiB/s (22.1MB/s-22.1MB/s), io=954MiB (1000MB), run=45320-45320msec
+   READ: bw=20.5MiB/s (21.5MB/s), 20.5MiB/s-20.5MiB/s (21.5MB/s-21.5MB/s), io=954MiB (1000MB), run=46501-46501msec
+   READ: bw=20.7MiB/s (21.7MB/s), 20.7MiB/s-20.7MiB/s (21.7MB/s-21.7MB/s), io=954MiB (1000MB), run=46092-46092msec
+   READ: bw=20.1MiB/s (21.1MB/s), 20.1MiB/s-20.1MiB/s (21.1MB/s-21.1MB/s), io=954MiB (1000MB), run=47367-47367msec
+benchmarking imgs/enwik9_128k.f2fs.img with f2fs
+mntdir/enwik9
+[randread]
+   READ: bw=8374KiB/s (8575kB/s), 8374KiB/s-8374KiB/s (8575kB/s-8575kB/s), io=954MiB (1000MB), run=116622-116622msec
+   READ: bw=8140KiB/s (8335kB/s), 8140KiB/s-8140KiB/s (8335kB/s-8335kB/s), io=954MiB (1000MB), run=119970-119970msec
+   READ: bw=8137KiB/s (8332kB/s), 8137KiB/s-8137KiB/s (8332kB/s-8332kB/s), io=954MiB (1000MB), run=120012-120012msec
+   READ: bw=8204KiB/s (8401kB/s), 8204KiB/s-8204KiB/s (8401kB/s-8401kB/s), io=954MiB (1000MB), run=119032-119032msec
+   READ: bw=8476KiB/s (8679kB/s), 8476KiB/s-8476KiB/s (8679kB/s-8679kB/s), io=954MiB (1000MB), run=115214-115214msec
+benchmarking imgs/enwik9_4k.squashfs.img with squashfs
+mntdir/enwik9
+[randread]
+   READ: bw=9544KiB/s (9773kB/s), 9544KiB/s-9544KiB/s (9773kB/s-9773kB/s), io=954MiB (1000MB), run=102321-102321msec
+   READ: bw=8903KiB/s (9117kB/s), 8903KiB/s-8903KiB/s (9117kB/s-9117kB/s), io=954MiB (1000MB), run=109684-109684msec
+   READ: bw=8949KiB/s (9164kB/s), 8949KiB/s-8949KiB/s (9164kB/s-9164kB/s), io=954MiB (1000MB), run=109119-109119msec
+   READ: bw=8886KiB/s (9099kB/s), 8886KiB/s-8886KiB/s (9099kB/s-9099kB/s), io=954MiB (1000MB), run=109898-109898msec
+   READ: bw=8767KiB/s (8977kB/s), 8767KiB/s-8767KiB/s (8977kB/s-8977kB/s), io=954MiB (1000MB), run=111394-111394msec
+benchmarking imgs/enwik9_16k.squashfs.img with squashfs
+mntdir/enwik9
+[randread]
+   READ: bw=37.0MiB/s (39.8MB/s), 37.0MiB/s-37.0MiB/s (39.8MB/s-39.8MB/s), io=954MiB (1000MB), run=25118-25118msec
+   READ: bw=39.3MiB/s (41.3MB/s), 39.3MiB/s-39.3MiB/s (41.3MB/s-41.3MB/s), io=954MiB (1000MB), run=24240-24240msec
+   READ: bw=35.5MiB/s (37.2MB/s), 35.5MiB/s-35.5MiB/s (37.2MB/s-37.2MB/s), io=954MiB (1000MB), run=26861-26861msec
+   READ: bw=39.3MiB/s (41.2MB/s), 39.3MiB/s-39.3MiB/s (41.2MB/s-41.2MB/s), io=954MiB (1000MB), run=24250-24250msec
+   READ: bw=35.6MiB/s (37.3MB/s), 35.6MiB/s-35.6MiB/s (37.3MB/s-37.3MB/s), io=954MiB (1000MB), run=26801-26801msec
+benchmarking imgs/enwik9_128k.squashfs.img with squashfs
+mntdir/enwik9
+[randread]
+   READ: bw=250MiB/s (262MB/s), 250MiB/s-250MiB/s (262MB/s-262MB/s), io=954MiB (1000MB), run=3816-3816msec
+   READ: bw=269MiB/s (282MB/s), 269MiB/s-269MiB/s (282MB/s-282MB/s), io=954MiB (1000MB), run=3542-3542msec
+   READ: bw=258MiB/s (270MB/s), 258MiB/s-258MiB/s (270MB/s-270MB/s), io=954MiB (1000MB), run=3699-3699msec
+   READ: bw=273MiB/s (286MB/s), 273MiB/s-273MiB/s (286MB/s-286MB/s), io=954MiB (1000MB), run=3495-3495msec
+   READ: bw=268MiB/s (281MB/s), 268MiB/s-268MiB/s (281MB/s-281MB/s), io=954MiB (1000MB), run=3560-3560msec
+
+
+benchmarking imgs/enwik9_4k.erofs.img with erofs
+mntdir/enwik9
+[randread_9m]
+   READ: bw=26.3MiB/s (27.6MB/s), 26.3MiB/s-26.3MiB/s (27.6MB/s-27.6MB/s), io=9216KiB (9437kB), run=342-342msec
+   READ: bw=25.5MiB/s (26.7MB/s), 25.5MiB/s-25.5MiB/s (26.7MB/s-26.7MB/s), io=9216KiB (9437kB), run=353-353msec
+   READ: bw=26.2MiB/s (27.4MB/s), 26.2MiB/s-26.2MiB/s (27.4MB/s-27.4MB/s), io=9216KiB (9437kB), run=344-344msec
+   READ: bw=26.2MiB/s (27.4MB/s), 26.2MiB/s-26.2MiB/s (27.4MB/s-27.4MB/s), io=9216KiB (9437kB), run=344-344msec
+   READ: bw=25.9MiB/s (27.2MB/s), 25.9MiB/s-25.9MiB/s (27.2MB/s-27.2MB/s), io=9216KiB (9437kB), run=347-347msec
+benchmarking imgs/enwik9_4k.ext4.img with ext4
+mntdir/enwik9
+[randread_9m]
+   READ: bw=30.3MiB/s (31.8MB/s), 30.3MiB/s-30.3MiB/s (31.8MB/s-31.8MB/s), io=9216KiB (9437kB), run=297-297msec
+   READ: bw=27.1MiB/s (28.4MB/s), 27.1MiB/s-27.1MiB/s (28.4MB/s-28.4MB/s), io=9216KiB (9437kB), run=332-332msec
+   READ: bw=25.4MiB/s (26.7MB/s), 25.4MiB/s-25.4MiB/s (26.7MB/s-26.7MB/s), io=9216KiB (9437kB), run=354-354msec
+   READ: bw=28.9MiB/s (30.3MB/s), 28.9MiB/s-28.9MiB/s (30.3MB/s-30.3MB/s), io=9216KiB (9437kB), run=311-311msec
+   READ: bw=29.2MiB/s (30.6MB/s), 29.2MiB/s-29.2MiB/s (30.6MB/s-30.6MB/s), io=9216KiB (9437kB), run=308-308msec
+benchmarking imgs/enwik9_16k.f2fs.img with f2fs
+mntdir/enwik9
+[randread_9m]
+   READ: bw=16.3MiB/s (17.1MB/s), 16.3MiB/s-16.3MiB/s (17.1MB/s-17.1MB/s), io=9216KiB (9437kB), run=551-551msec
+   READ: bw=19.1MiB/s (20.0MB/s), 19.1MiB/s-19.1MiB/s (20.0MB/s-20.0MB/s), io=9216KiB (9437kB), run=471-471msec
+   READ: bw=20.8MiB/s (21.8MB/s), 20.8MiB/s-20.8MiB/s (21.8MB/s-21.8MB/s), io=9216KiB (9437kB), run=433-433msec
+   READ: bw=18.7MiB/s (19.6MB/s), 18.7MiB/s-18.7MiB/s (19.6MB/s-19.6MB/s), io=9216KiB (9437kB), run=481-481msec
+   READ: bw=20.7MiB/s (21.7MB/s), 20.7MiB/s-20.7MiB/s (21.7MB/s-21.7MB/s), io=9216KiB (9437kB), run=435-435msec
+benchmarking imgs/enwik9_128k.f2fs.img with f2fs
+mntdir/enwik9
+[randread_9m]
+   READ: bw=7493KiB/s (7673kB/s), 7493KiB/s-7493KiB/s (7673kB/s-7673kB/s), io=9216KiB (9437kB), run=1230-1230msec
+   READ: bw=8371KiB/s (8571kB/s), 8371KiB/s-8371KiB/s (8571kB/s-8571kB/s), io=9216KiB (9437kB), run=1101-1101msec
+   READ: bw=7993KiB/s (8185kB/s), 7993KiB/s-7993KiB/s (8185kB/s-8185kB/s), io=9216KiB (9437kB), run=1153-1153msec
+   READ: bw=8149KiB/s (8344kB/s), 8149KiB/s-8149KiB/s (8344kB/s-8344kB/s), io=9216KiB (9437kB), run=1131-1131msec
+   READ: bw=8518KiB/s (8722kB/s), 8518KiB/s-8518KiB/s (8722kB/s-8722kB/s), io=9216KiB (9437kB), run=1082-1082msec
+benchmarking imgs/enwik9_4k.squashfs.img with squashfs
+mntdir/enwik9
+[randread_9m]
+   READ: bw=9035KiB/s (9252kB/s), 9035KiB/s-9035KiB/s (9252kB/s-9252kB/s), io=9216KiB (9437kB), run=1020-1020msec
+   READ: bw=8597KiB/s (8803kB/s), 8597KiB/s-8597KiB/s (8803kB/s-8803kB/s), io=9216KiB (9437kB), run=1072-1072msec
+   READ: bw=8573KiB/s (8779kB/s), 8573KiB/s-8573KiB/s (8779kB/s-8779kB/s), io=9216KiB (9437kB), run=1075-1075msec
+   READ: bw=8134KiB/s (8329kB/s), 8134KiB/s-8134KiB/s (8329kB/s-8329kB/s), io=9216KiB (9437kB), run=1133-1133msec
+   READ: bw=9328KiB/s (9552kB/s), 9328KiB/s-9328KiB/s (9552kB/s-9552kB/s), io=9216KiB (9437kB), run=988-988msec
+benchmarking imgs/enwik9_16k.squashfs.img with squashfs
+mntdir/enwik9
+[randread_9m]
+   READ: bw=9272KiB/s (9494kB/s), 9272KiB/s-9272KiB/s (9494kB/s-9494kB/s), io=9216KiB (9437kB), run=994-994msec
+   READ: bw=9650KiB/s (9882kB/s), 9650KiB/s-9650KiB/s (9882kB/s-9882kB/s), io=9216KiB (9437kB), run=955-955msec
+   READ: bw=9.85MiB/s (10.3MB/s), 9.85MiB/s-9.85MiB/s (10.3MB/s-10.3MB/s), io=9216KiB (9437kB), run=914-914msec
+   READ: bw=9491KiB/s (9719kB/s), 9491KiB/s-9491KiB/s (9719kB/s-9719kB/s), io=9216KiB (9437kB), run=971-971msec
+   READ: bw=9433KiB/s (9659kB/s), 9433KiB/s-9433KiB/s (9659kB/s-9659kB/s), io=9216KiB (9437kB), run=977-977msec
+benchmarking imgs/enwik9_128k.squashfs.img with squashfs
+mntdir/enwik9
+[randread_9m]
+   READ: bw=10.0MiB/s (10.5MB/s), 10.0MiB/s-10.0MiB/s (10.5MB/s-10.5MB/s), io=9216KiB (9437kB), run=899-899msec
+   READ: bw=10.3MiB/s (10.8MB/s), 10.3MiB/s-10.3MiB/s (10.8MB/s-10.8MB/s), io=9216KiB (9437kB), run=873-873msec
+   READ: bw=9825KiB/s (10.1MB/s), 9825KiB/s-9825KiB/s (10.1MB/s-10.1MB/s), io=9216KiB (9437kB), run=938-938msec
+   READ: bw=9.84MiB/s (10.3MB/s), 9.84MiB/s-9.84MiB/s (10.3MB/s-10.3MB/s), io=9216KiB (9437kB), run=915-915msec
+   READ: bw=10.2MiB/s (10.7MB/s), 10.2MiB/s-10.2MiB/s (10.7MB/s-10.7MB/s), io=9216KiB (9437kB), run=883-883msec
+
+
+After revert commit 93e72b3c612a ("squashfs: migrate from ll_rw_block usage to BIO")
+benchmarking imgs/enwik9_4k.squashfs.img with squashfs
+mntdir/enwik9
+[randread_9m]
+   READ: bw=20.3MiB/s (21.3MB/s), 20.3MiB/s-20.3MiB/s (21.3MB/s-21.3MB/s), io=9216KiB (9437kB), run=444-444msec
+   READ: bw=15.2MiB/s (15.0MB/s), 15.2MiB/s-15.2MiB/s (15.0MB/s-15.0MB/s), io=9216KiB (9437kB), run=591-591msec
+   READ: bw=18.1MiB/s (18.0MB/s), 18.1MiB/s-18.1MiB/s (18.0MB/s-18.0MB/s), io=9216KiB (9437kB), run=497-497msec
+   READ: bw=17.1MiB/s (17.0MB/s), 17.1MiB/s-17.1MiB/s (17.0MB/s-17.0MB/s), io=9216KiB (9437kB), run=525-525msec
+   READ: bw=19.8MiB/s (20.8MB/s), 19.8MiB/s-19.8MiB/s (20.8MB/s-20.8MB/s), io=9216KiB (9437kB), run=454-454msec
+benchmarking imgs/enwik9_16k.squashfs.img with squashfs
+mntdir/enwik9
+[randread_9m]
+   READ: bw=15.6MiB/s (16.4MB/s), 15.6MiB/s-15.6MiB/s (16.4MB/s-16.4MB/s), io=9216KiB (9437kB), run=577-577msec
+   READ: bw=18.2MiB/s (19.1MB/s), 18.2MiB/s-18.2MiB/s (19.1MB/s-19.1MB/s), io=9216KiB (9437kB), run=495-495msec
+   READ: bw=17.4MiB/s (18.3MB/s), 17.4MiB/s-17.4MiB/s (18.3MB/s-18.3MB/s), io=9216KiB (9437kB), run=516-516msec
+   READ: bw=17.6MiB/s (18.4MB/s), 17.6MiB/s-17.6MiB/s (18.4MB/s-18.4MB/s), io=9216KiB (9437kB), run=512-512msec
+   READ: bw=15.8MiB/s (16.6MB/s), 15.8MiB/s-15.8MiB/s (16.6MB/s-16.6MB/s), io=9216KiB (9437kB), run=568-568msec
+benchmarking imgs/enwik9_128k.squashfs.img with squashfs
+mntdir/enwik9
+[randread_9m]
+   READ: bw=9366KiB/s (9591kB/s), 9366KiB/s-9366KiB/s (9591kB/s-9591kB/s), io=9216KiB (9437kB), run=984-984msec
+   READ: bw=9521KiB/s (9749kB/s), 9521KiB/s-9521KiB/s (9749kB/s-9749kB/s), io=9216KiB (9437kB), run=968-968msec
+   READ: bw=8486KiB/s (8690kB/s), 8486KiB/s-8486KiB/s (8690kB/s-8690kB/s), io=9216KiB (9437kB), run=1086-1086msec
+   READ: bw=8760KiB/s (8971kB/s), 8760KiB/s-8760KiB/s (8971kB/s-8971kB/s), io=9216KiB (9437kB), run=1052-1052msec
+   READ: bw=8455KiB/s (8658kB/s), 8455KiB/s-8455KiB/s (8658kB/s-8658kB/s), io=9216KiB (9437kB), run=1090-1090msec
+
+
